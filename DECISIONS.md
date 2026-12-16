@@ -15,6 +15,16 @@ networking, deployment, and operational complexity.
 
 ### Decision
 
+
+
+
+
+
+
+
+
+
+
 We will start with a modular monolith.
 
 Each major responsibility will have its own package or module
